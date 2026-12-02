@@ -1,0 +1,41 @@
+﻿ID , Name,EMAIL,Phone,City
+101,  María José Martín  ,MJ.MARTIN@GMAIL.COM,+34 (610) 10.10.10,Madrid
+102,"Martín, María José", mj.martin@gmail.com ,0034-610-101-010,
+103,MARIA JOSE MARTIN,,610101010,Madrid
+110,Íñigo Muñoz,inigo.munoz@empresa.com,,
+111,Inigo Munoz,INIGO.MUNOZ@empresa.com,+34 622 000 111,Pamplona
+120,Javier Ruiz,jruiz@empresa.com,,Madrid
+121,J. Ruiz,jruiz@empresa.com,655 123 456,Madrid
+122,Juan Ruiz,juan.ruiz@gmail.com,655123456,Madrid
+130,Sofía Navarro,sofia.navarro@gmail.com,,Valencia
+131,Sofia Navarro Gil,sofia.navarro@gmail.com,+34 633 100 200,Valencia
+132,S. Navarro,s.navarro@uni.es,633100200,Valencia
+140,Carlos Pérez,carlos.perez@acme.es,+34 91 555 12 34,Madrid
+141,Elena Pérez,elena.perez@acme.es,915551234,Madrid
+142,Tomás Vega,tomas.vega@acme.es,+34 915 55 12 34,Madrid
+150,Pedro López,familia.lopez@gmail.com,+34 644 000 001,Sevilla
+151,Marta López,familia.lopez@gmail.com,+34 644 000 002,Sevilla
+160,David Romero,david.romero@gmail.com,+34 611 222 333,Madrid
+161,David Romero,dromero@outlook.es,+34 699 888 777,Málaga
+170,Ana Castro,ana.castro@gmail.com,+34 600 700 800,Bilbao
+171,Anabel Castro,anabel.castro@gmail.com,600 700 800,Bilbao
+180,Lucía Fernández,lucia.fernandez@gmail.com,+34 600 11 22 33,Bilbao
+181,Lucía,,600112233,
+190,"José ""Pepe"" Gil",pepe.gil@gmail.com,+34 677 111 222,"Alcalá de Henares, Madrid"
+191,José Gil,PEPE.GIL@GMAIL.COM,,Alcalá de Henares
+200,Laura Gómez,laura.gomez@,n/a,Madrid
+201,Laura Gómez,laura@@gomez.com,n/a,Madrid
+202,Raúl Ortega,raul.ortega@empresa,12345,Toledo
+203,Raúl Ortega,raul.ortega@empresa,+1 (415) 555-0100,Toledo
+204,Pablo Sanz,,,Segovia
+205,Mario Martín,mario.martin@gmail.com,+44 610 101 010 99,London
+101,Duplicate Id,dup@x.com,600000001,Madrid
+abc,Bad Id,bad@x.com,600000002,Madrid
+210,,nameless@x.com,600000003,Madrid
+211,   ,spaces@x.com,600000004,Madrid
+212,Too Few,few@x.com
+213,Too,Many,Columns,In,This,Row
+214,"Unterminated,quote@x.com,600000005,Madrid
+
+   
+ 215 ,Spaced Id,spaced.id@x.com,600000006,Madrid
